@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns:display="http://www.w3.org/1999/xhtml"
+      xmlns:text-align="http://www.w3.org/1999/xhtml">
 <head>
     <meta charset="UTF-8">
     <title>Login</title>
 
-    <head th:replace="/fragments/head :: head">
+    <head th:replace="fragments/head :: head">
 </head>
 <body>
 <div class="container">
@@ -33,6 +34,11 @@
             </div>
             <button type="submit" id="loginBtn">Login</button>
         </div>
+<!--        <div class="buttons" style="display:flex; justify-content:center;">-->
+<!--            <button type="button" style="width: 200px;" onclick="location.href='/register'">-->
+<!--                Sign Up-->
+<!--            </button>-->
+<!--        </div>-->
     </form>
 </div>
 
