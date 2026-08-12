@@ -42,7 +42,7 @@ public class AccountController {
     @GetMapping("/login")
     public String loginPage() {
 
-        return "/user/login";
+        return "user/login";
     }
 
     @GetMapping("/forgot-password")
